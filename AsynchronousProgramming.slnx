@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="CADeadLock/CADeadLock.csproj" />
+  <Project Path="CAMultithreading/CAMultithreading.csproj" />
+  <Project Path="CApRocessAndThread/CApRocessAndThread.csproj" />
+  <Project Path="CARaceCondition/CARaceCondition.csproj" />
+  <Project Path="CASequential/CASequential.csproj" />
+  <Project Path="CAThreadPool/CAThreadPool.csproj" />
+</Solution>
